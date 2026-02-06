@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madhav & Vidushi - Wedding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">M & V</a>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">We're Getting Married</p>
+            <h1 class="hero-title">Madhav <span>&</span> Vidushi</h1>
+            <div class="hero-date">
+                <div class="date-ornament"></div>
+                <p>Save the Date</p>
+                <h2>8th February 2026</h2>
+                <div class="date-ornament"></div>
+            </div>
+            <div id="countdown" class="countdown">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">000</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section id="story" class="story">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Story</h2>
+                <div class="ornament"></div>
+            </div>
+            <div class="story-content">
+                <div class="story-image">
+                    <div class="image-frame">
+                        <img src="images/PXL_20260204_161319605.jpg" alt="Madhav & Vidushi">
+                    </div>
+                </div>
+                <div class="story-text">
+                    <h3>How We Met</h3>
+                    <p>Some love stories are written in the stars, and ours began with a chance encounter that felt like destiny. What started as a simple hello turned into endless conversations, shared dreams, and a love that grows stronger with each passing day.</p>
+                    <p>Through every adventure, every challenge, and every beautiful moment, we knew we had found something special in each other. Now, we're ready to begin the greatest adventure of all - spending forever together.</p>
+                    <div class="story-signature">
+                        <span>Madhav & Vidushi</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="container">
+            <div class="section-header">
+                <h2>Wedding Events</h2>
+                <div class="ornament"></div>
+                <p class="events-venue-info">Wood Castle Spa & Resort</p>
+            </div>
+
+            <!-- Day Tabs -->
+            <div class="day-tabs">
+                <button class="day-tab active" data-day="day1">Day 1<span>Feb 7</span></button>
+                <button class="day-tab" data-day="day2">Day 2<span>Feb 8</span></button>
+                <button class="day-tab" data-day="day3">Day 3<span>Feb 9</span></button>
+            </div>
+
+            <!-- Day 1 - February 7, 2026 -->
+            <div class="day-schedule active" id="day1">
+                <div class="schedule-header">
+                    <h3>7th February 2026</h3>
+                    <p>Haldi & Sagai Ceremonies</p>
+                </div>
+                <div class="schedule-content">
+                    <div class="schedule-image">
+                        <img src="images/day1-schedule.jpeg" alt="Day 1 Schedule - February 7, 2026">
+                    </div>
+                    <div class="schedule-events">
+                        <div class="schedule-item">
+                            <span class="event-time">11:00 AM</span>
+                            <div class="event-details">
+                                <h4>Welcome</h4>
+                                <p>Wood Castle Spa & Resort</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="event-time">01:00 PM</span>
+                            <div class="event-details">
+                                <h4>Haldi</h4>
+                                <p>Pool Side</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="event-time">01:30 PM</span>
+                            <div class="event-details">
+                                <h4>Lunch</h4>
+                                <p>Exotica Food Court</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="event-time">04:00 PM</span>
+                            <div class="event-details">
+                                <h4>Sagai</h4>
+                                <p>Raga Hall</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="event-time">04:00 PM</span>
+                            <div class="event-details">
+                                <h4>High Tea</h4>
+                                <p>Outside Raga Hall</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="event-time">05:00 PM</span>
+                            <div class="event-details">
+                                <h4>Bhaat + Gaur</h4>
+                                <p>Mini Hall (Bride Side)</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="event-time">08:00 PM</span>
+                            <div class="event-details">
+                                <h4>Dinner</h4>
+                                <p>Exotica Food Court</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 2 - February 8, 2026 -->
+            <div class="day-schedule" id="day2">
+                <div class="schedule-header">
+                    <h3>8th February 2026</h3>
+                    <p>Wedding Day</p>
+                </div>
+                <div class="schedule-content">
+                    <div class="schedule-image">
+                        <img src="images/day2-schedule.jpeg" alt="Day 2 Schedule - February 8, 2026">
+                    </div>
+                    <div class="schedule-events">
+                        <div class="schedule-item">
+                            <span class="event-time">Till 10:30 AM</span>
+                            <div class="event-details">
+                                <h4>Breakfast</h4>
+                                <p>Respective Hotel's Restaurant</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="event-time">09:30 AM</span>
+                            <div class="event-details">
+                                <h4>Ghurchari</h4>
+                                <p>Reception Area</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item highlight">
+                            <span class="event-time">12:30 PM</span>
+                            <div class="event-details">
+                                <h4>Jaimal</h4>
+                                <p>Green Miles Lawn</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="event-time">01:30 PM</span>
+                            <div class="event-details">
+                                <h4>Lunch</h4>
+                                <p>Glass House Lawn</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item highlight">
+                            <span class="event-time">03:00 PM</span>
+                            <div class="event-details">
+                                <h4>Musical Phere</h4>
+                                <p>Green Miles Lawn</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="event-time">04:30 PM</span>
+                            <div class="event-details">
+                                <h4>High Tea</h4>
+                                <p>Green Miles Lawn</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item highlight">
+                            <span class="event-time">07:30 PM</span>
+                            <div class="event-details">
+                                <h4>Reception</h4>
+                                <p>Green Miles Lawn</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 3 - February 9, 2026 -->
+            <div class="day-schedule" id="day3">
+                <div class="schedule-header">
+                    <h3>9th February 2026</h3>
+                    <p>Vidai & Departure</p>
+                </div>
+                <div class="schedule-content">
+                    <div class="schedule-image">
+                        <img src="images/day3-schedule.jpeg" alt="Day 3 Schedule - February 9, 2026">
+                    </div>
+                    <div class="schedule-events">
+                        <div class="schedule-item highlight">
+                            <span class="event-time">Early Morning</span>
+                            <div class="event-details">
+                                <h4>Vidai</h4>
+                                <p>Wood Castle Resort</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="event-time">Till 10:30 AM</span>
+                            <div class="event-details">
+                                <h4>Breakfast</h4>
+                                <p>Respective Hotel's Restaurant</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="event-time">11:00 AM</span>
+                            <div class="event-details">
+                                <h4>Checkout</h4>
+                                <p>Safe travels!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Moments</h2>
+                <div class="ornament"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="images/PXL_20260204_161310549.jpg" alt="Madhav & Vidushi at Reception">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/IMG_20260204_170911047_HDR.jpg" alt="Haldi Ceremony">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/PXL_20260204_050916910.jpg" alt="Friends Celebration">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/PXL_20260204_081934275.jpg" alt="Venue Decoration">
+                </div>
+                <div class="gallery-item large">
+                    <img src="images/IMG-20260205-WA0043.jpg" alt="Family Photo">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/PXL_20260204_161319605.jpg" alt="The Couple">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h2>Madhav & Vidushi</h2>
+                <p class="footer-date">8th February 2026</p>
+                <div class="footer-hashtag">#MadVidLove</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
